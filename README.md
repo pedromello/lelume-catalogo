@@ -1,4 +1,10 @@
-# Lellume · Catálogo de personalizados
+# Lellume · Endereço alternativo
+
+O GitHub Pages publica apenas a pasta `redirect` neste repositório. Ela encaminha os acessos de [lelume.pedro.tec.br](https://lelume.pedro.tec.br/) para [lellume.pedro.tec.br](https://lellume.pedro.tec.br/), preservando as opções de navegação e o produto selecionado na URL.
+
+Faça as alterações no catálogo pelo [repositório principal](https://github.com/pedromello/lellume-catalogo). Para conferir o redirecionamento, execute `node --test tests/redirect.test.mjs`.
+
+## Versão original do catálogo
 
 Catálogo responsivo de ímãs, minicalendários e impressos personalizados. Cada produto abre uma conversa pelo WhatsApp com uma mensagem que inclui as escolhas do cliente.
 
@@ -8,7 +14,7 @@ O projeto usa React e Vite. Com Node.js 22 ou superior e npm, execute `npm ci` e
 
 ## Publicação e testes
 
-Execute `npm run build` e depois `node --test tests/*.test.mjs`. A cada envio à branch `main`, o GitHub Actions executa os dois comandos e publica a pasta `dist/client` no GitHub Pages. As páginas usam rotas com hash e caminhos relativos para funcionar também em subpastas.
+Execute `npm run build` e depois `node --test tests/*.test.mjs` para testar a versão original localmente.
 
 Para gerar uma versão portátil com as fotos, fontes e código incorporados, execute `node scripts/standalone.mjs` após a compilação. Abra o arquivo `Lellume.html` no navegador. O WhatsApp precisa de internet.
 
